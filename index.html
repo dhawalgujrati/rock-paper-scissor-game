@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="scissor.jpg" type="image/x-icon">
+    <title>Rock Paper Scissor game</title>
+</head>
+<body>
+    <div class="nav"><p>Rock-Paper-Scissor</p></div>
+    <div class="circles">
+        <button class="circle" id="rock"><i class="fa-solid fa-hand-back-fist"></i></button>
+        <button class="circle" id="paper"><i class="fa-solid fa-hand"></i></button>
+        <button class="circle" id="scissor"><i class="fa-solid fa-hand-scissors"></i></button>
+    </div>
+    <div class="scoreboard">
+        <div class="score">
+            <p id="u-score"><b>0</b></p>
+            <p id="uname">YOU</p>
+        </div>
+        <div class="score">
+            <p id="c-score"><b>0</b></p>
+            <p id="cname">COMP</p>
+        </div>
+    </div>
+
+    <div class="status" id="msg"><p>Play your Move!</p></div>
+    
+    <script id="play" src="script.js"></script>
+    </body>
+</html>

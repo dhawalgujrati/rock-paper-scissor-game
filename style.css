@@ -1,0 +1,124 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.nav{
+    height: 80px;
+    width: 100%;
+    font-size: 34px;
+    text-align: center;
+    line-height: 5rem;
+    background-color: rgb(22, 22, 22);
+    color: white;
+    animation:bg-cycle 10s linear infinite;
+}
+.circles{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.circle{
+    height: 170px;
+    width: 170px;
+    border-radius: 50%;
+    background-color: green;
+    color: rgb(255, 255, 255);
+    font-size: 100px;
+    text-align: center;
+    align-content: center;
+    margin-top: 50px;
+    border: 15px solid rgb(22,22,22);
+    cursor: pointer;
+}
+.circle:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    transform: scale(1.1);
+    border: 15px solid green;
+}
+.scoreboard{
+    display: flex;
+    justify-content: center;
+    gap: 6rem;
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.score{
+    font-size: 30px;
+}
+
+#u-score, #c-score{
+    font-size: 50px;
+}
+
+#msg{
+    font-size: 2rem;
+    background-color: rgb(0, 29, 0);
+    color: white;
+    border-radius: 30px;
+    width:fit-content;
+    margin: auto;
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+ @keyframes bg-cycle{
+    0%   { background:#e74c3c; }
+    25%  { background:#3498db; }
+    50%  { background:#2ecc71; }
+    75%  { background:#f39c12; }
+    100% { background:#9b59b6; }
+  }
+@media (max-width: 520px) {
+  .nav {
+    height: max-content;
+    width: 100%;
+    font-size: 30px;
+  }
+
+  .circles {
+    flex-direction: column;
+    align-items: center;
+  }
+  .circle{
+    height: 140px;
+    width: 140px;
+    border-radius: 50%;
+    background-color: green;
+    color: rgb(255, 255, 255);
+    font-size: 60px;
+    text-align: center;
+    align-content: center;
+    margin-top: 30px;
+    border: 7px solid rgb(22,22,22);
+    cursor: pointer;
+}
+.circle:hover{
+    background-color: rgb(255, 255, 255);
+    color: rgb(0, 0, 0);
+    transform: scale(1.1);
+    border: 7px solid green;
+}
+.score{
+    font-size: 20px;
+}
+
+#u-score, #c-score{
+    font-size: 35px;
+}
+#msg{
+    font-size: 26px;
+    background-color: rgb(0, 29, 0);
+    color: white;
+    border-radius: 15px;
+    width:max-content;
+    margin: auto;
+    margin-top: 5rem;
+    display: flex;
+    justify-content: center;
+    padding: 9px;
+}
+}
